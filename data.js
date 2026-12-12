@@ -16,6 +16,32 @@ const CITIES = [
     url: 'https://cif.mofcom.gov.cn/newsite/html/sichuan/html/282519/2025/10/14/1760431375236.html',
   },
   {
+    id: 'chongqing',
+    city: '重庆',
+    country: '中国',
+    region: '中国',
+    market: '南川区潮汐摊区',
+    headline: '同一块地方，早市和夜市卖什么？',
+    story:
+      '重庆市政府 2026 年 2 月报道，南川按品类和时段安排潮汐摊区。蔬果摊当时可在早上 6 点到 9 点、下午 4 点到 7 点经营，卤菜、零食等夜市摊的时段是晚上 6 点到 9 点半。当地的安排不能直接套到其他区，也不能据此认定任意餐食都能卖。',
+    lesson:
+      '想做鸡腿饭，先拿菜单和装配流程去问点位管理方，确认能不能卖热食、能否使用保温设备、允许几点进场。若只开放夜市，午餐计划就缺少合适的时段。把装卸、试摆和清场时间从可售时间里扣出来，再估算高峰能接几单。',
+    check: '按区县查询最新方案和当场空位。向属地市场监管部门确认适用的经营资格、备案公示、制售地点和温控要求。',
+    date: '2026-02-06',
+    source: '重庆市人民政府网《南川“潮汐摊区”成全国城市治理创新优秀案例》',
+    url: 'https://www.cq.gov.cn/ywdt/zwhd/qxdt/202602/t20260206_15387405.html',
+    more: [
+      {
+        source: '重庆市城市管理局《重庆市哪些地方可以临时占道经营？》',
+        url: 'https://cgj.cq.gov.cn/zczxwdk/zcwd/csglzf_370262/202512/t20251210_15229857.html',
+      },
+      {
+        source: '重庆市城市管理局《重庆市食品生产加工小作坊和食品摊贩管理条例》第三章',
+        url: 'https://cgj.cq.gov.cn/zwgk_173/fdzdgknr/lzyj/dfxfg/202602/t20260213_15443655.html',
+      },
+    ],
+  },
+  {
     id: 'shanghai',
     city: '上海',
     country: '中国',
@@ -745,7 +771,7 @@ const GUIDES = [
     ],
     action: '打开备货模拟，把四款成本换成实际报价，再将白灼猪肉饭的备货量从 5 改成 3，看剩货和结余怎么变。',
     tool: 'batch',
-    city: 'singapore',
+    city: 'chongqing',
     sources: [1],
   },
   {
