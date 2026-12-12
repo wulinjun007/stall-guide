@@ -1,0 +1,5 @@
+.DS_Store
+.env*
+node_modules/
+stall-guide-*.json
+street-stall-knowledge-data*.json

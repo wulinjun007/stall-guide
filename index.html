@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="给第一次出摊的你。用选址对比、利润计算器和出摊清单准备一场试卖，读全球市集案例，找到适合小摊的 GitHub 项目。"
+    />
+    <title>摆摊指南 · 从选品到收摊</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+    <script defer src="expert.js"></script>
+    <script defer src="tools.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">跳到正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home"><img src="favicon.svg" width="30" height="30" alt="" />摆摊指南</a>
+        <nav aria-label="主导航" id="nav">
+          <a href="#home">首页</a><a href="#guide">实战手册</a><a href="#world">全球市集</a
+          ><a href="#projects">GitHub 项目</a><a href="#tools">出摊工具</a>
+        </nav>
+        <div class="actions">
+          <button class="icon" data-act="search" aria-label="搜索全站" title="搜索全站  ⌘ K"></button>
+          <a class="icon" id="stash" href="#saved" aria-label="我的收藏" title="我的收藏"></a>
+          <button
+            class="icon mobile"
+            aria-controls="nav"
+            aria-expanded="false"
+            data-act="menu"
+            aria-label="展开导航"
+          ></button>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"><noscript>请开启 JavaScript 查看摆摊手册、案例与工具。</noscript></main>
+    <footer>
+      <div class="wrap">
+        <div class="footnav">
+          <a class="brand" href="#home"><img src="favicon.svg" alt="" width="24" height="24" />摆摊指南</a
+          ><a href="#sources">资料来源</a><a href="#notes">我的复盘</a><a href="#saved">收藏与备份</a
+          ><a href="https://github.com/wulinjun007/stall-guide" target="_blank" rel="noopener noreferrer"
+            >GitHub ↗</a
+          >
+        </div>
+        <p>
+          案例按原文时间与地区记录。出摊前，请向当地主管部门和主办方确认当期要求。插图为 AI 生成的场景示意。
+        </p>
+      </div>
+    </footer>
+    <dialog id="find" aria-label="搜索全站">
+      <div id="findbar">
+        <span></span
+        ><input
+          type="search"
+          aria-label="搜索关键词"
+          placeholder="搜索手册、城市、项目和工具"
+          autocomplete="off"
+          maxlength="80"
+        /><button data-act="close">取消</button>
+      </div>
+      <div id="results"></div>
+    </dialog>
+    <div role="status" id="message"></div>
+  </body>
+</html>
